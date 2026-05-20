@@ -1,0 +1,14 @@
+{
+  "name": "burnscope",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.24.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
+    "@supabase/supabase-js": "^2.106.1",
+    "lucide-react": "^1.16.0",
+    "resend": "^6.12.3",
+    "uuid": "^14.0.0",
+    "zod": "^4.4.3"
+  }
+}
